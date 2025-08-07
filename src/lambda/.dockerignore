@@ -1,0 +1,24 @@
+# .dockerignore for Lambda container build
+# Only exclude files that might exist in the lambda source directory
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing files
+test_*.py
+*_test.py
+tests/
+
+# Documentation
+*.md
+README*
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
